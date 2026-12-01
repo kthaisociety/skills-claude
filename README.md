@@ -31,4 +31,14 @@ claude plugin update ais@ais-claude
 claude plugin update ais-max@ais-claude
 ```
 
-Restart Claude Code to apply the update.
+## Uninstall
+
+Remove `ais-max` first, since it builds on `ais`, then the marketplace:
+
+```
+claude plugin uninstall ais-max@ais-claude
+claude plugin uninstall ais@ais-claude
+claude plugin marketplace remove ais-claude
+```
+
+Restart Claude Code to finish.
