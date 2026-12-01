@@ -1,0 +1,21 @@
+{
+  "name": "ais-claude",
+  "owner": {
+    "name": "KTHAIS"
+  },
+  "description": "KTHAIS skills for Claude Code: the ais plugin and its add-on, ais-max.",
+  "plugins": [
+    {
+      "name": "ais",
+      "source": "./ais",
+      "version": "1.0.0",
+      "description": "Write tickets and epics, grill plans into docs, amend conventions, and ready PRs."
+    },
+    {
+      "name": "ais-max",
+      "source": "./ais-max",
+      "version": "1.0.0",
+      "description": "Max's TDD ticket chain, explainers and writing rules. Install ais first."
+    }
+  ]
+}
